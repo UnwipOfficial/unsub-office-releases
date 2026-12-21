@@ -1,7 +1,7 @@
 {
-  "version": "0.14.0",
-  "url": "https://raw.githubusercontent.com/UnwipOfficial/unsub-office-releases/main/updates/unsub-office-0.14.0.zip",
-  "sha256": "3d0c4e16ab6b216c6eb01e2f5f57761048f47ae3209fb2c7ef40d8b7ea1c398a",
-  "sig": "flnC2wDbncLzjprxw6soQD5sc3CbgIDsumGiAwxNJJ0e7MTkRJFTtVvpZ5gIym3xHFW8MQJ7Jr1fNOIVHhv+xg==",
-  "notes": "- Sheets: find and replace (Ctrl+F, Ctrl+H), in what cells show and in formulas.\n- Sheets: drop-down lists in cells (⋯ > Drop-down list). The Expenses template has categories to pick from.\n- Templates: start a letter, invoice, budget and more from New ▾ > New from a template, or save your own.\n- The PC app opens Word, Excel, CSV and PDF files from Windows (it's in their Open with list).\n- The PC app now updates itself.\n"
+  "version": "0.16.0",
+  "url": "https://raw.githubusercontent.com/UnwipOfficial/unsub-office-releases/main/updates/unsub-office-0.16.0.zip",
+  "sha256": "4e01df5ad27029e5feaba35d82db2f834c1263e05c8202b011dfff1a402ef094",
+  "sig": "Nl4AMhvovkrSu2eqUUKTvwewbH7f7fzXbq9XB7Luiu9XJO47V+6Y4w5+JnmrhMKmmbCunP3Qei5P64w9LzfslA==",
+  "notes": "- Templates, redone from research into what people use most: proper layouts, a light look, sample content that shows what goes where, and business sheets that print as one tidy page.\n- The invoice works anywhere: set its title, your tax's name and rate, and the days to pay in the box beside it (the box doesn't print).\n- New templates: Cover letter, Project plan, Invoices sent, Calendar (a whole year), Monthly planner, Weekly timesheet, Stock list and Task list.\n- The template gallery shows a picture of each template's page.\n- Sheets: text sizes, ⋯ > Hide the gridlines, times of day (type 9:30 am or 17:45), and ⋯ > Print only the selected cells for a set print page. Charts now print too.\n- Docs: shade table cells, and tables with lines between the rows only or no lines at all.\n"
 }
