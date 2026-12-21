@@ -1,0 +1,7 @@
+{
+  "version": "0.14.0",
+  "url": "https://raw.githubusercontent.com/UnwipOfficial/unsub-office-releases/main/updates/unsub-office-0.14.0.zip",
+  "sha256": "3d0c4e16ab6b216c6eb01e2f5f57761048f47ae3209fb2c7ef40d8b7ea1c398a",
+  "sig": "flnC2wDbncLzjprxw6soQD5sc3CbgIDsumGiAwxNJJ0e7MTkRJFTtVvpZ5gIym3xHFW8MQJ7Jr1fNOIVHhv+xg==",
+  "notes": "- Sheets: find and replace (Ctrl+F, Ctrl+H), in what cells show and in formulas.\n- Sheets: drop-down lists in cells (⋯ > Drop-down list). The Expenses template has categories to pick from.\n- Templates: start a letter, invoice, budget and more from New ▾ > New from a template, or save your own.\n- The PC app opens Word, Excel, CSV and PDF files from Windows (it's in their Open with list).\n- The PC app now updates itself.\n"
+}
