@@ -1,7 +1,7 @@
 {
-  "version": "0.16.0",
-  "url": "https://raw.githubusercontent.com/UnwipOfficial/unsub-office-releases/main/updates/unsub-office-0.16.0.zip",
-  "sha256": "4e01df5ad27029e5feaba35d82db2f834c1263e05c8202b011dfff1a402ef094",
-  "sig": "Nl4AMhvovkrSu2eqUUKTvwewbH7f7fzXbq9XB7Luiu9XJO47V+6Y4w5+JnmrhMKmmbCunP3Qei5P64w9LzfslA==",
-  "notes": "- Templates, redone from research into what people use most: proper layouts, a light look, sample content that shows what goes where, and business sheets that print as one tidy page.\n- The invoice works anywhere: set its title, your tax's name and rate, and the days to pay in the box beside it (the box doesn't print).\n- New templates: Cover letter, Project plan, Invoices sent, Calendar (a whole year), Monthly planner, Weekly timesheet, Stock list and Task list.\n- The template gallery shows a picture of each template's page.\n- Sheets: text sizes, ⋯ > Hide the gridlines, times of day (type 9:30 am or 17:45), and ⋯ > Print only the selected cells for a set print page. Charts now print too.\n- Docs: shade table cells, and tables with lines between the rows only or no lines at all.\n"
+  "version": "0.17.0",
+  "url": "https://raw.githubusercontent.com/UnwipOfficial/unsub-office-releases/main/updates/unsub-office-0.17.0.zip",
+  "sha256": "4a23c8e216fe57ad03a776d18e597983713829d1048618d2214111a15db579e0",
+  "sig": "kM20dROfgWLAn8b5kcDDVOz1As5FThQhXXWMdi5xzW+qC3nWq8yI93n8mCu7TMY0OLgcz5ltW5Wvb9gpWhToxQ==",
+  "notes": "- Sheets: notes on cells. Right-click a cell (or press Shift+F2) and choose Add a note. An orange corner marks the cell, and the note shows beside it when you pick it. Notes go into Excel files and come back from them, notes made in Excel included.\n- Sheets: right-click > Show minus numbers in red, for any number format (Accounting brackets too). They print in red as well.\n- The Income and expenses and Monthly budget templates now show a loss or overspending in red.\n- Fixed: a drop-down list added to an empty cell disappeared straight away.\n- Behind-the-scenes infrastructure work.\n"
 }
