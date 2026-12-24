@@ -1,7 +1,7 @@
 {
-  "version": "0.17.0",
-  "url": "https://raw.githubusercontent.com/UnwipOfficial/unsub-office-releases/main/updates/unsub-office-0.17.0.zip",
-  "sha256": "4a23c8e216fe57ad03a776d18e597983713829d1048618d2214111a15db579e0",
-  "sig": "kM20dROfgWLAn8b5kcDDVOz1As5FThQhXXWMdi5xzW+qC3nWq8yI93n8mCu7TMY0OLgcz5ltW5Wvb9gpWhToxQ==",
-  "notes": "- Sheets: notes on cells. Right-click a cell (or press Shift+F2) and choose Add a note. An orange corner marks the cell, and the note shows beside it when you pick it. Notes go into Excel files and come back from them, notes made in Excel included.\n- Sheets: right-click > Show minus numbers in red, for any number format (Accounting brackets too). They print in red as well.\n- The Income and expenses and Monthly budget templates now show a loss or overspending in red.\n- Fixed: a drop-down list added to an empty cell disappeared straight away.\n- Behind-the-scenes infrastructure work.\n"
+  "version": "0.17.1",
+  "url": "https://raw.githubusercontent.com/UnwipOfficial/unsub-office-releases/main/updates/unsub-office-0.17.1.zip",
+  "sha256": "881c002e408636981711f4f28d80fe39d69a0345c439ec061e2a2292ef6a2155",
+  "sig": "MvUPqIVvWet5+PFMqUUx+kuEZQvcOUCH1n4wcLpcdyAXt4BzwFjjn7ODMO3YWfmIQX+VkBXfT4w5knmEGVGhIA==",
+  "notes": "- Fixed: selecting text in a document could stutter and jump while grammar checking was on.\n- A space flagged by the grammar check (two spaces, a space before a comma) now has dots under it, so it no longer looks like selected text.\n- Your documents are grouped by type on the home screen: documents, spreadsheets and PDFs, each newest first. The side panel's Not in a folder list is grouped the same way.\n- Settings > Writing is tidier: Check spelling, Check grammar and one Fix as I type switch come first (open it to change each fix), with the rest under More options. Your choices are kept.\n- Settings > About: the reset button now reads Restore settings to default, and asks first.\n- Settings > About: the list of what Unsub is built with is now behind an Open-source licences button, with each licence to read in full.\n- Fixed: a question asked from inside Settings (like the reset) opened hidden behind it, so the button seemed to do nothing.\n"
 }
